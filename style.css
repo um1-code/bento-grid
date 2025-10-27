@@ -1,0 +1,280 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;}
+
+:root {
+  /* Background / surface colours */
+  --body-bg: #FEF8F6;
+  --box-one: #F9EAE7;
+  --box-two: hsl(256, 67%, 59%);
+  --box-three: hsl(254, 88%, 90%);
+  --box-four: hsl(39, 100%, 71%);
+  --box-five: hsl(0, 0%, 100%);
+}
+
+/* 1️⃣ Regular */
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/static/DMSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2️⃣ Medium */
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/static/DMSans-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 3️⃣ Medium Italic */
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/static/DMSans-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* 4️⃣ Variable (normal) */
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/DMSans-VariableFont_opsz,wght.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 5️⃣ Variable (italic) */
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/DMSans-Italic-VariableFont_opsz,wght.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+body {
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--body-bg);
+}
+
+p {
+    font-size: 18px;
+}
+
+.attribution {
+    font-size: 11px; 
+    text-align: center;
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+}
+
+.box {
+    display: grid;
+    grid-template-columns: 200px 250px 250px 200px; 
+    grid-template-rows: auto;
+
+    grid-template-areas: 
+    'one two two three'
+    'one five six  three'
+    'four five six three'
+    'four seven eight eight' ;
+
+}
+
+.box-one {
+    grid-area: one;
+    background-color: var(--box-one);
+    border: 0 solid var(--box-one);
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 500;
+
+    img {
+        width: 160px;
+        padding-top: 13px;
+    }
+
+    p {
+        font-size: 1.7rem;
+        text-indent: 0;
+        letter-spacing: -2px;
+        margin: -5px;
+        padding: -4;
+    }
+
+    i {
+        font-family: 'DM Sans';
+        color: var(--box-two);
+        font-style: italic;
+        font-display: swap;
+        font-weight: 600;
+        display: block;
+        margin: -2px;
+        padding: -1;
+    }
+}
+
+.box-two {
+    grid-area: two;
+    background-color: var(--box-two);
+    color: var(--box-five);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    font-size: 1.7rem;
+
+    font-weight: 700;
+    font-style: normal;
+
+    img {
+        width: 100px;
+    }
+
+    b {
+        color: var(--box-four);
+    }
+
+    h1 {
+        gap: 10px;
+        
+        h1 {
+            display: block;
+        }
+    }
+
+    p {
+        font-size: 10px;
+    }
+}
+
+.box-three {
+    grid-area: three;
+    background-color: var( --box-three);
+    overflow: hidden;
+
+    img {
+        height: 270px;
+        width: 270px;
+        margin: 0.5rem;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+
+    p {
+        font-size: smaller;
+    }
+}
+
+.box-four {
+    grid-area: four;
+    background-color: var(--box-four);
+
+    img {
+        margin-top: 2rem;
+        width: 150px;
+    }
+
+    p {
+        font-size: 1.5rem;
+        font-weight: 600;
+        word-spacing: -3px;
+        letter-spacing: -1px;
+    }
+}
+
+.box-five {
+    grid-area: five;
+    background-color: var(--box-five);
+    letter-spacing: -1px;
+    overflow: hidden;
+    font-weight: 500;
+
+
+    img {
+        width: 300px
+    }
+}
+
+.box-six {
+    grid-area: six;
+    background-color: var(--box-four);
+    max-height: 13rem;
+    overflow: hidden;
+
+    img {
+        width: 200px;
+        margin-top: 0.5rem;
+    }
+
+    p {
+        font-weight: 600;
+        letter-spacing: -1px;
+        font-size: 1.3rem;
+    }
+}
+
+.box-seven {
+    grid-area: seven;
+    background-color: var(--box-five);
+
+    img {
+        margin: 1rem;
+        width: 160px;
+    }
+
+    b {
+        font-weight: 600;
+        font-size: 3rem;
+    }
+
+    p {
+        font-size: 10px;
+    }
+}
+
+.box-eight {
+    grid-area: eight;
+    background-color: var(--box-two);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        width: 200px;
+    }
+
+    p {
+        font-size: 1.6rem;
+        color: white;
+        font-weight: 800;
+    }
+}
+
+.item {
+    padding: 1rem;
+    margin: 0.5rem;
+    border-radius: 5px;
+}

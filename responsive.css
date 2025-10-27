@@ -1,0 +1,96 @@
+
+
+/* ============================= */
+/* 📱 RESPONSIVE DESIGN SECTION */
+/* ============================= */
+
+/* Tablet view (≤ 1024px) */
+@media (max-width: 1024px) {
+  .box {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "one two"
+      "three five"
+      "six four"
+      "seven eight";
+  }
+
+  .box-two,
+  .box-eight {
+    font-size: 1.3rem;
+  }
+
+  .box-three img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .box-five img,
+  .box-six img {
+    width: 150px;
+  }
+}
+
+/* Mobile view (≤ 768px) */
+@media (max-width: 768px) {
+  .box {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "two"
+      "five"
+      "six"
+      "three"
+      "eight"
+      "seven"
+      "one"
+      "four";
+  }
+
+  body {
+    padding: 0.5rem;
+  }
+
+  .item {
+    margin: 0.3rem 0;
+  }
+
+  .box-two,
+  .box-eight {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .box-two img,
+  .box-eight img {
+    width: 120px;
+  }
+
+  .box-one p,
+  .box-two p,
+  .box-three p {
+    font-size: 1rem;
+  }
+}
+
+/* Tiny devices (≤ 480px) */
+@media (max-width: 480px) {
+  .box-two,
+  .box-eight {
+    font-size: 1rem;
+  }
+
+  .box-three img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .box-five img,
+  .box-six img,
+  .box-seven img {
+    width: 120px;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+}
